@@ -1,6 +1,22 @@
-# Hi there 👋
+# <div align="center">Hi 👋, I'm Elumalai P</div>
 
-## MERN Stack Developer | React.js Developer | JavaScript Developer
+<p align="center">
+  <img src="https://github.com/Elu620758.png" width="150" height="150" alt="Elumalai P" />
+</p>
+
+<h3 align="center">
+  MERN Stack Developer | React.js Developer | JavaScript Developer
+</h3>
+
+<p align="center">
+  📍 Chennai, Tamil Nadu, India
+</p>
+
+<p align="center">
+  <a href="https://github.com/Elu620758">GitHub</a> •
+  <a href="https://www.linkedin.com/in/elumalai-p-a108a0320/">LinkedIn</a> •
+  <a href="mailto:elumalai620758@gmail.com">Email</a>
+</p>
 
 ---
 
